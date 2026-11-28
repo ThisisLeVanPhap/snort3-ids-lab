@@ -1,0 +1,54 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+**/.streamlit/secrets.toml
+
+# Python environments and caches
+.venv/
+.venv-*/
+.venv-dashboard/
+.venv-release-test/
+.venv-qa/
+/releases/
+/build/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor, OS and runtime files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
+*~
+*.log
+*.log.*
+alert_json.txt
+alert_json.txt.*
+
+# Packet captures, including compressed copies
+*.pcap
+*.pcap.*
+*.pcapng
+*.pcapng.*
+*.cap
+*.cap.*
+
+# Generated lab evidence
+/artifacts/*
+!/artifacts/README.md
+/.study-qa-path
+/.phase6b-path
+/.phase6c-path

@@ -1,0 +1,909 @@
+{
+  "revision": 2,
+  "evaluation_unit": "primary repetition-1 case execution per detector/profile",
+  "security_quantitative": false,
+  "primary_repetition": 1,
+  "profiles": [
+    "baseline",
+    "tuned"
+  ],
+  "profile_hashes": {
+    "snort/snort.lua": "251a21eb94fbac9e326a2bb929321883e238dd84cb1e7a74e449d74cd00a56d8",
+    "snort/profiles/baseline.rules": "2c7f3ba81beb862d556d028cfa91f7969e7147f9a8e6151c894e7669e82384ad",
+    "snort/profiles/tuned.rules": "9c7508a7623d9a4a9479e69f2795a4c9e69124129c7a4eddf63b26bd748f433d",
+    "snort/profiles/scan-baseline.lua": "1ca7a9ea346cbd38b34030cba91e11f9368a9467477a72863cb6d902191c59b1",
+    "snort/profiles/scan-tuned.lua": "d6d5ca51c097f37df798cb291699465a0fb0fb5d84b9f425c26ca30429f5a192"
+  },
+  "cases": [
+    {
+      "case_id": "HTTP-001",
+      "scenario_id": "HTTP-001",
+      "group": "http",
+      "description": "GET /health",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/health",
+        "response": 200,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Does not satisfy common exact GET path target",
+      "security_label": "benign_lab_request",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-002",
+      "scenario_id": "HTTP-002",
+      "group": "http",
+      "description": "GET /admin",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/admin",
+        "response": 200,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "GET normalized path equals /admin",
+      "security_label": "assumed_monitored_admin",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 3,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-003",
+      "scenario_id": "HTTP-003",
+      "group": "http",
+      "description": "GET /administrator",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/administrator",
+        "response": 404,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Does not satisfy common exact GET path target",
+      "security_label": "benign_lab_request",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 3,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-004",
+      "scenario_id": "HTTP-004",
+      "group": "http",
+      "description": "GET /admin?source=lab",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/admin?source=lab",
+        "response": 404,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "GET normalized path equals /admin",
+      "security_label": "assumed_monitored_admin",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-005",
+      "scenario_id": "HTTP-005",
+      "group": "http",
+      "description": "GET /admin/",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/admin/",
+        "response": 404,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Does not satisfy common exact GET path target",
+      "security_label": "benign_lab_request",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-006",
+      "scenario_id": "HTTP-006",
+      "group": "http",
+      "description": "GET /",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/",
+        "response": 404,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Does not satisfy common exact GET path target",
+      "security_label": "benign_lab_request",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-007",
+      "scenario_id": "HTTP-007",
+      "group": "http",
+      "description": "POST /admin",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "POST",
+        "path": "/admin",
+        "response": 501,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Does not satisfy common exact GET path target",
+      "security_label": "benign_lab_request",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-008",
+      "scenario_id": "HTTP-008",
+      "group": "http",
+      "description": "GET /%61dmin",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/%61dmin",
+        "response": 404,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "GET normalized path equals /admin",
+      "security_label": "assumed_monitored_admin",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-009",
+      "scenario_id": "HTTP-009",
+      "group": "http",
+      "description": "GET /about",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/about",
+        "response": 404,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Does not satisfy common exact GET path target",
+      "security_label": "benign_lab_request",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-010",
+      "scenario_id": "HTTP-010",
+      "group": "http",
+      "description": "GET /admin",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/admin",
+        "response": 200,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "GET normalized path equals /admin",
+      "security_label": "assumed_authorized_admin",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-011",
+      "scenario_id": "HTTP-011",
+      "group": "http",
+      "description": "GET /docs/../admin",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/docs/../admin",
+        "response": 404,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "GET normalized path equals /admin",
+      "security_label": "assumed_monitored_admin",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "HTTP-012",
+      "scenario_id": "HTTP-012",
+      "group": "http",
+      "description": "GET //admin",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "//admin",
+        "response": 200,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "GET normalized path equals /admin",
+      "security_label": "assumed_monitored_admin",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "GET normalized path exactly /admin",
+      "negative_definition": "Any other method or normalized path",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-101",
+      "scenario_id": "SCAN-101",
+      "group": "scan",
+      "description": "Single successful HTTP connection",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/health",
+        "response": 200,
+        "count": 1
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Limited valid connection activity below existing scan thresholds",
+      "security_label": "benign_lab_connection",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 3,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-102",
+      "scenario_id": "SCAN-102",
+      "group": "scan",
+      "description": "Five valid HTTP connections to one service",
+      "traffic_spec": {
+        "kind": "http",
+        "method": "GET",
+        "path": "/health",
+        "response": 200,
+        "count": 5,
+        "interval": 0.2
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Limited valid connection activity below existing scan thresholds",
+      "security_label": "benign_lab_connection",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-103",
+      "scenario_id": "SCAN-103",
+      "group": "scan",
+      "description": "Ten successful TCP connections to one service",
+      "traffic_spec": {
+        "kind": "tcp",
+        "ports": [
+          8080
+        ],
+        "count": 10,
+        "interval": 0.2
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Limited valid connection activity below existing scan thresholds",
+      "security_label": "benign_lab_connection",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-104",
+      "scenario_id": "SCAN-104",
+      "group": "scan",
+      "description": "Authorized four-port service inventory, three closed ports",
+      "traffic_spec": {
+        "kind": "tcp",
+        "ports": [
+          8077,
+          8078,
+          8079,
+          8080
+        ],
+        "count": 1,
+        "interval": 0.5
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Limited valid connection activity below existing scan thresholds",
+      "security_label": "assumed_authorized_inventory",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-105",
+      "scenario_id": "SCAN-105",
+      "group": "scan",
+      "description": "One closed-service diagnostic connection",
+      "traffic_spec": {
+        "kind": "tcp",
+        "ports": [
+          8095
+        ],
+        "count": 1,
+        "interval": 0.5
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": false,
+      "ground_truth_rationale": "Limited valid connection activity below existing scan thresholds",
+      "security_label": "benign_lab_connection",
+      "expected_signature_match": {
+        "baseline": false,
+        "tuned": false
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-106",
+      "scenario_id": "SCAN-106",
+      "group": "scan",
+      "description": "Out-of-policy 32-port connect scan",
+      "traffic_spec": {
+        "kind": "nmap",
+        "ports": "8064-8095",
+        "max_rate": 10,
+        "max_retries": 1,
+        "host_timeout_seconds": 60
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "Full 32-port scan above existing medium/high thresholds",
+      "security_label": "assumed_out_of_policy_scan",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 3,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-107",
+      "scenario_id": "SCAN-107",
+      "group": "scan",
+      "description": "Slower out-of-policy 32-port connect scan",
+      "traffic_spec": {
+        "kind": "nmap",
+        "ports": "8064-8095",
+        "max_rate": 2,
+        "max_retries": 1,
+        "host_timeout_seconds": 60
+      },
+      "evaluation_layers": [
+        "A",
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "Full 32-port scan above existing medium/high thresholds",
+      "security_label": "assumed_out_of_policy_scan",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    },
+    {
+      "case_id": "SCAN-108",
+      "scenario_id": "SCAN-108",
+      "group": "scan",
+      "description": "Assumed authorized 32-port administrative scan",
+      "traffic_spec": {
+        "kind": "nmap",
+        "ports": "8064-8095",
+        "max_rate": 10,
+        "max_retries": 1,
+        "host_timeout_seconds": 60
+      },
+      "evaluation_layers": [
+        "B"
+      ],
+      "ground_truth_label": true,
+      "ground_truth_rationale": "Full 32-port scan above existing medium/high thresholds",
+      "security_label": "assumed_authorized_inventory",
+      "expected_signature_match": {
+        "baseline": true,
+        "tuned": true
+      },
+      "detection_profiles": [
+        "baseline",
+        "tuned"
+      ],
+      "valid_mode": "offline",
+      "positive_definition": "Nmap 32-port scan in specified lab conditions",
+      "negative_definition": "Specified limited legitimate connection activity",
+      "repetitions": 1,
+      "evidence_requirements": [
+        "capture.pcap",
+        "alert_json.txt",
+        "snort_stdout.log",
+        "snort_stderr.log",
+        "snort.lua",
+        "local.rules",
+        "config_exit.json",
+        "snort_exit.json",
+        "manifest.json",
+        "validation.json"
+      ]
+    }
+  ],
+  "planned_cases": 20,
+  "planned_primary_cases": 18,
+  "planned_captures": 28,
+  "planned_runs": 56,
+  "revision_reason": "HTTP-012 response corrected from 404 to 200 after real BaseHTTPRequestHandler leading-slash normalization. All ground-truth labels, native expected matches and detector profiles unchanged."
+}

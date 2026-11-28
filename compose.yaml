@@ -1,0 +1,34 @@
+name: snort3-ids-lab
+services:
+  sensor:
+    image: snort3-ids-lab:sensor
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    network_mode: service:web
+    cap_drop: [ALL]
+    cap_add: [NET_RAW]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - ./artifacts:/evidence
+      - ./snort:/lab:ro
+  web:
+    image: python@sha256:ca2726dd4885e40d7c5eb66c255e5ffa699e5f581c760d2fa1187db12fdd47f3
+    command: ["python", "-u", "/app/server.py"]
+    volumes:
+      - ./web:/app:ro
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [lab]
+  traffic:
+    image: snort3-ids-lab:traffic
+    build:
+      context: .
+      dockerfile: traffic/Dockerfile
+    command: ["sleep", "infinity"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [lab]
+networks:
+  lab:
+    internal: true
