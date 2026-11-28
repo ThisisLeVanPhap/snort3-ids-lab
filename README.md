@@ -48,13 +48,15 @@ Dừng dashboard:
 | `infra/`, `traffic/`, `web/` | Docker image và web server nội bộ |
 | `evaluation/protocol.json` | Định nghĩa kịch bản và protocol app sử dụng |
 | `.streamlit/`, `compose.yaml` | Cấu hình dashboard và Docker lab |
-| `artifacts/` | Dữ liệu và trạng thái sinh trong quá trình chạy; Git bỏ qua |
+| `artifacts/` | Dữ liệu lịch sử đi kèm app; dữ liệu và trạng thái chạy mới được Git bỏ qua |
 
 ## Dữ liệu dashboard
 
-Dữ liệu lịch sử hiện có trên máy được giữ nguyên trong `artifacts/evaluations/` và `artifacts/runs/`. Bản clone mới từ GitHub không chứa dữ liệu này; trang lịch sử sẽ thông báo chưa có evaluation. Live Demo vẫn có thể tạo dữ liệu phiên mới khi Docker lab sẵn sàng.
+Repository chứa sẵn hai dataset thực nghiệm trong `artifacts/evaluations/` và 58 run liên quan trong `artifacts/runs/` (khoảng 2,9 MB). Sau khi clone và cài thư viện, dashboard đọc được lịch sử ngay, không cần Docker hoặc chép dữ liệu riêng. Danh sách dữ liệu đi kèm nằm trong `artifacts/history_selection.json`.
 
-Để xem lại lịch sử trên máy khác, chép các thư mục evaluation và toàn bộ run liên quan vào đúng vị trí dưới `artifacts/`, giữ nguyên cấu trúc và nội dung để kiểm tra SHA-256. Có thể chép cả hai thư mục `artifacts/evaluations/` và `artifacts/runs/`. Không cần chép virtualenv; tạo lại bằng các lệnh cài đặt phía trên.
+Dataset nghiệm thu `20261124T101956Z-607255b9` có kết quả PASS và là lựa chọn mặc định: 20 cases, 56 runs, 28 PCAP, 31 cảnh báo, 4 detector/profile. Dataset cũ `20261124T100931Z-644453b4` có kết quả INVALID; giữ lại để đối chiếu lịch sử, không coi là kết quả đã nghiệm thu.
+
+Các file dữ liệu gốc được giữ nguyên byte; `.gitattributes` tắt chuyển đổi xuống dòng đối với evidence để SHA-256 vẫn khớp khi clone trên Windows. Chỉ các thư mục lịch sử đã chọn được Git theo dõi. Run mới, phiên Live Demo, log launcher và trạng thái tiến trình vẫn được bỏ qua. Không cần chép virtualenv; tạo lại bằng các lệnh cài đặt phía trên.
 
 ## Tài liệu và kiểm thử cục bộ
 

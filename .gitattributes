@@ -1,0 +1,4 @@
+# Historical evidence is checked by SHA-256. Preserve its original bytes on
+# add/commit/checkout, including when core.autocrlf=true on Windows.
+artifacts/evaluations/** -text
+artifacts/runs/** -text

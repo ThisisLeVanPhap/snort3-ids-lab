@@ -1,0 +1,48 @@
+10:11:30.001689 IP 172.18.0.3.46482 > 172.18.0.2.8080: Flags [S], seq 800594096, win 64240, options [mss 1460,sackOK,TS val 1366149823 ecr 0,nop,wscale 7], length 0
+E..<..@.@.............../...........XX.........
+Qm..........
+10:11:30.001770 IP 172.18.0.2.8080 > 172.18.0.3.46482: Flags [S.], seq 37906591, ack 800594097, win 65160, options [mss 1460,sackOK,TS val 2125303365 ecr 1366149823,nop,wscale 7], length 0
+E..<..@.@................Bh./.......XX.........
+~..EQm......
+10:11:30.001814 IP 172.18.0.3.46482 > 172.18.0.2.8080: Flags [.], ack 1, win 502, options [nop,nop,TS val 1366149823 ecr 2125303365], length 0
+E..4..@.@.............../....Bh.....XP.....
+Qm..~..E
+10:11:30.001941 IP 172.18.0.3.46482 > 172.18.0.2.8080: Flags [P.], seq 1:82, ack 1, win 502, options [nop,nop,TS val 1366149823 ecr 2125303365], length 81: HTTP: GET /administrator HTTP/1.1
+E.....@.@..A............/....Bh.....X......
+Qm..~..EGET /administrator HTTP/1.1
+Host: 172.18.0.2:8080
+Accept-Encoding: identity
+
+
+10:11:30.001951 IP 172.18.0.2.8080 > 172.18.0.3.46482: Flags [.], ack 82, win 509, options [nop,nop,TS val 2125303365 ecr 1366149823], length 0
+E..43.@.@................Bh./.......XP.....
+~..EQm..
+10:11:30.002507 IP 172.18.0.2.8080 > 172.18.0.3.46482: Flags [P.], seq 1:140, ack 82, win 509, options [nop,nop,TS val 2125303366 ecr 1366149823], length 139: HTTP: HTTP/1.1 404 Not Found
+E...3.@.@................Bh./.......X......
+~..FQm..HTTP/1.1 404 Not Found
+Server: BaseHTTP/0.6 Python/3.11.18
+Date: Tue, 24 Nov 2026 10:11:30 GMT
+Content-Length: 10
+Connection: close
+
+
+10:11:30.002581 IP 172.18.0.3.46482 > 172.18.0.2.8080: Flags [.], ack 140, win 501, options [nop,nop,TS val 1366149824 ecr 2125303366], length 0
+E..4.	@.@.............../....Bi+....XP.....
+Qm..~..F
+10:11:30.002640 IP 172.18.0.2.8080 > 172.18.0.3.46482: Flags [P.], seq 140:150, ack 82, win 509, options [nop,nop,TS val 2125303366 ecr 1366149824], length 10: HTTP
+E..>3.@.@................Bi+/.......XZ.....
+~..FQm..not found
+
+10:11:30.002659 IP 172.18.0.3.46482 > 172.18.0.2.8080: Flags [.], ack 150, win 501, options [nop,nop,TS val 1366149824 ecr 2125303366], length 0
+E..4.
+@.@.............../....Bi5....XP.....
+Qm..~..F
+10:11:30.002756 IP 172.18.0.2.8080 > 172.18.0.3.46482: Flags [F.], seq 150, ack 82, win 509, options [nop,nop,TS val 2125303366 ecr 1366149824], length 0
+E..43.@.@................Bi5/.......XP.....
+~..FQm..
+10:11:30.002931 IP 172.18.0.3.46482 > 172.18.0.2.8080: Flags [F.], seq 82, ack 151, win 501, options [nop,nop,TS val 1366149824 ecr 2125303366], length 0
+E..4..@.@.............../....Bi6....XP.....
+Qm..~..F
+10:11:30.002942 IP 172.18.0.2.8080 > 172.18.0.3.46482: Flags [.], ack 83, win 509, options [nop,nop,TS val 2125303366 ecr 1366149824], length 0
+E..43.@.@................Bi6/.......XP.....
+~..FQm..

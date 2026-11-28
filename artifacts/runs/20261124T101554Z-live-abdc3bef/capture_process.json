@@ -1,0 +1,241 @@
+{
+  "Id": "25a7e40b68dfad62393585193cb867d5b4e3a5fc9e412416d5ecfe5045468f2b",
+  "Created": "2026-11-24T10:16:01.90700357Z",
+  "Path": "tcpdump",
+  "Args": [
+    "--immediate-mode",
+    "-Z",
+    "root",
+    "-p",
+    "-U",
+    "-i",
+    "eth0",
+    "-s",
+    "0",
+    "-w",
+    "/out/capture.pcap",
+    "tcp and host 172.18.0.3 and host 172.18.0.2"
+  ],
+  "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 56176,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-11-24T10:16:02.058038021Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "Image": "sha256:3484281dba03284064df4ede387d3f82ddd3827ebb6b0c3d0239a100fa511efd",
+  "ResolvConfPath": "/var/lib/docker/containers/8620cb17737c6b8774dcb79f758512a256b59c17e3409e8f6f19122c4c7fdce2/resolv.conf",
+  "HostnamePath": "/var/lib/docker/containers/8620cb17737c6b8774dcb79f758512a256b59c17e3409e8f6f19122c4c7fdce2/hostname",
+  "HostsPath": "/var/lib/docker/containers/8620cb17737c6b8774dcb79f758512a256b59c17e3409e8f6f19122c4c7fdce2/hosts",
+  "LogPath": "/var/lib/docker/containers/25a7e40b68dfad62393585193cb867d5b4e3a5fc9e412416d5ecfe5045468f2b/25a7e40b68dfad62393585193cb867d5b4e3a5fc9e412416d5ecfe5045468f2b-json.log",
+  "Name": "/snort3-ids-lab-capture-10acc1b375",
+  "RestartCount": 0,
+  "Driver": "overlayfs",
+  "Platform": "linux",
+  "MountLabel": "",
+  "ProcessLabel": "",
+  "AppArmorProfile": "",
+  "ExecIDs": null,
+  "HostConfig": {
+    "Binds": [
+      "F:\\20261\\attt\\demo\\snort3-ids-lab\\artifacts\\runs\\20261124T101554Z-live-abdc3bef:/out",
+      "F:\\20261\\attt\\demo\\snort3-ids-lab\\artifacts\\runs\\20261124T101554Z-live-abdc3bef:/config:ro"
+    ],
+    "ContainerIDFile": "",
+    "LogConfig": {
+      "Type": "json-file",
+      "Config": {}
+    },
+    "NetworkMode": "container:8620cb17737c6b8774dcb79f758512a256b59c17e3409e8f6f19122c4c7fdce2",
+    "PortBindings": {},
+    "RestartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+      0,
+      0
+    ],
+    "CapAdd": [
+      "CAP_NET_RAW"
+    ],
+    "CapDrop": [
+      "ALL"
+    ],
+    "CgroupnsMode": "private",
+    "Dns": [],
+    "DnsOptions": [],
+    "DnsSearch": [],
+    "ExtraHosts": null,
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 0,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": [
+      "no-new-privileges:true"
+    ],
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 0,
+    "NanoCpus": 0,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": [],
+    "BlkioDeviceReadBps": [],
+    "BlkioDeviceWriteBps": [],
+    "BlkioDeviceReadIOps": [],
+    "BlkioDeviceWriteIOps": [],
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": [],
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 0,
+    "MemorySwappiness": null,
+    "OomKillDisable": null,
+    "PidsLimit": null,
+    "Ulimits": [],
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+      "/proc/asound",
+      "/proc/acpi",
+      "/proc/interrupts",
+      "/proc/kcore",
+      "/proc/keys",
+      "/proc/latency_stats",
+      "/proc/timer_list",
+      "/proc/timer_stats",
+      "/proc/sched_debug",
+      "/proc/scsi",
+      "/sys/firmware",
+      "/sys/devices/virtual/powercap"
+    ],
+    "ReadonlyPaths": [
+      "/proc/bus",
+      "/proc/fs",
+      "/proc/irq",
+      "/proc/sys",
+      "/proc/sysrq-trigger"
+    ],
+    "Init": true
+  },
+  "GraphDriver": {
+    "Data": null,
+    "Name": "overlayfs"
+  },
+  "Mounts": [
+    {
+      "Type": "bind",
+      "Source": "F:\\20261\\attt\\demo\\snort3-ids-lab\\artifacts\\runs\\20261124T101554Z-live-abdc3bef",
+      "Destination": "/out",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "F:\\20261\\attt\\demo\\snort3-ids-lab\\artifacts\\runs\\20261124T101554Z-live-abdc3bef",
+      "Destination": "/config",
+      "Mode": "ro",
+      "RW": false,
+      "Propagation": "rprivate"
+    }
+  ],
+  "Config": {
+    "Hostname": "8620cb17737c",
+    "Domainname": "",
+    "User": "root",
+    "AttachStdin": false,
+    "AttachStdout": false,
+    "AttachStderr": false,
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+      "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+      "tcpdump",
+      "--immediate-mode",
+      "-Z",
+      "root",
+      "-p",
+      "-U",
+      "-i",
+      "eth0",
+      "-s",
+      "0",
+      "-w",
+      "/out/capture.pcap",
+      "tcp and host 172.18.0.3 and host 172.18.0.2"
+    ],
+    "Image": "sha256:3484281dba03284064df4ede387d3f82ddd3827ebb6b0c3d0239a100fa511efd",
+    "Volumes": null,
+    "WorkingDir": "/home/snorty",
+    "Entrypoint": null,
+    "OnBuild": null,
+    "Labels": {
+      "com.docker.compose.project": "snort3-ids-lab",
+      "com.docker.compose.service": "sensor",
+      "com.docker.compose.version": "2.39.2",
+      "it4015.live.process": "capture",
+      "it4015.live.project": "snort3-ids-lab",
+      "it4015.live.run": "20261124T101554Z-live-abdc3bef"
+    }
+  },
+  "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "",
+    "SandboxKey": "",
+    "Ports": {},
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {}
+  },
+  "ImageManifestDescriptor": {
+    "mediaType": "application/vnd.oci.image.manifest.v1+json",
+    "digest": "sha256:c2fa28f9557e5db26192ed2dfcb916ae76fe0b2c997f04c2676b83048d897587",
+    "size": 2007,
+    "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+    }
+  }
+}

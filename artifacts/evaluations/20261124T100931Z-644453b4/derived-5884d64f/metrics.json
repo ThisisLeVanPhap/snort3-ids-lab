@@ -1,0 +1,102 @@
+{
+  "evaluation_A": {
+    "http": {
+      "baseline": {
+        "TP": 3,
+        "FP": 3,
+        "TN": 3,
+        "FN": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "fpr": 0.5,
+        "specificity": 0.5,
+        "f1": 0.6666666666666666,
+        "na_reasons": {},
+        "evaluated_cases": 9,
+        "excluded_runs": 0,
+        "unverified_runs": 2,
+        "actual_snort_alerts": 6,
+        "relevant_alerts": 6
+      },
+      "tuned": {
+        "TP": 3,
+        "FP": 0,
+        "TN": 6,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "f1": 1.0,
+        "na_reasons": {},
+        "evaluated_cases": 9,
+        "excluded_runs": 0,
+        "unverified_runs": 2,
+        "actual_snort_alerts": 3,
+        "relevant_alerts": 3
+      }
+    },
+    "scan": {
+      "baseline": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "fpr": null,
+        "specificity": null,
+        "f1": null,
+        "na_reasons": {
+          "precision": "N/A because denominator is zero",
+          "recall": "N/A because denominator is zero",
+          "f1": "N/A because precision or recall is undefined",
+          "fpr": "N/A because denominator is zero",
+          "specificity": "N/A because denominator is zero"
+        },
+        "evaluated_cases": 0,
+        "excluded_runs": 0,
+        "unverified_runs": 7,
+        "actual_snort_alerts": 0,
+        "relevant_alerts": 0
+      },
+      "tuned": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0,
+        "precision": null,
+        "recall": null,
+        "fpr": null,
+        "specificity": null,
+        "f1": null,
+        "na_reasons": {
+          "precision": "N/A because denominator is zero",
+          "recall": "N/A because denominator is zero",
+          "f1": "N/A because precision or recall is undefined",
+          "fpr": "N/A because denominator is zero",
+          "specificity": "N/A because denominator is zero"
+        },
+        "evaluated_cases": 0,
+        "excluded_runs": 0,
+        "unverified_runs": 7,
+        "actual_snort_alerts": 0,
+        "relevant_alerts": 0
+      }
+    }
+  },
+  "evaluation_B": {
+    "status": "QUALITATIVE_ONLY",
+    "metrics": null,
+    "reason": "No enforced authentication/access policy; security labels are assumptions"
+  },
+  "named_cases": 20,
+  "primary_cases": 18,
+  "planned_runs": 56,
+  "recorded_runs": 26,
+  "valid_runs": 26,
+  "excluded_runs": 0,
+  "unverified_runs": 30,
+  "independent_captures": 13,
+  "actual_alerts_all_valid_runs": 15
+}

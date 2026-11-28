@@ -1,0 +1,52 @@
+{
+  "Name": "snort3-ids-lab_lab",
+  "Id": "dcd27dc458e052ec82015b9fe5bfbe0f4c7486fd0470bc74363630faed69dd66",
+  "Created": "2026-11-24T10:09:33.009324011Z",
+  "Scope": "local",
+  "Driver": "bridge",
+  "EnableIPv4": true,
+  "EnableIPv6": false,
+  "IPAM": {
+    "Driver": "default",
+    "Options": null,
+    "Config": [
+      {
+        "Subnet": "172.18.0.0/16",
+        "Gateway": "172.18.0.1"
+      }
+    ]
+  },
+  "Internal": true,
+  "Attachable": false,
+  "Ingress": false,
+  "ConfigFrom": {
+    "Network": ""
+  },
+  "ConfigOnly": false,
+  "Containers": {
+    "8620cb17737c6b8774dcb79f758512a256b59c17e3409e8f6f19122c4c7fdce2": {
+      "Name": "snort3-ids-lab-web-1",
+      "EndpointID": "c762832f76e29bc14f29fa06bef71692e4841e80646f6be8b56a8a5f42dff401",
+      "MacAddress": "fe:1b:87:44:34:db",
+      "IPv4Address": "172.18.0.2/16",
+      "IPv6Address": ""
+    },
+    "9255b359907e7a9f321f788728e41eb29e0452fb627325703c963b1fbac7ef7c": {
+      "Name": "snort3-ids-lab-traffic-1",
+      "EndpointID": "4f5db7562873f191cf5ba48d6adf9f894eb1ea7de1d2cb96713a903e32ce0b8b",
+      "MacAddress": "4a:fb:f9:c4:6f:8f",
+      "IPv4Address": "172.18.0.3/16",
+      "IPv6Address": ""
+    }
+  },
+  "Options": {
+    "com.docker.network.enable_ipv4": "true",
+    "com.docker.network.enable_ipv6": "false"
+  },
+  "Labels": {
+    "com.docker.compose.config-hash": "4848aa2e6e9fe60c3ee8f020ef17d1792d3199b8b4e01e7795bf1484fa183271",
+    "com.docker.compose.network": "lab",
+    "com.docker.compose.project": "snort3-ids-lab",
+    "com.docker.compose.version": "2.39.2"
+  }
+}

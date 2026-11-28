@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "expected_alert": true,
+  "observed_custom_alerts": 1,
+  "total_alerts": 1,
+  "event_types": [
+    "122:1:1"
+  ]
+}

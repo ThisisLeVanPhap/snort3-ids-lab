@@ -1,0 +1,21 @@
+READY F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T101442Z-live-0ec9dc53
+F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T101442Z-live-0ec9dc53
+Traceback (most recent call last):
+  File "F:\20261\attt\demo\snort3-ids-lab\scripts\evaluation_experiments.py", line 46, in collect
+    with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\20261\attt\demo\snort3-ids-lab\scripts\scenarios.py", line 99, in execute
+    return live_demo(identifier, spec=spec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\20261\attt\demo\snort3-ids-lab\scripts\live.py", line 233, in live_demo
+    compose('exec', '-T', 'traffic', 'python', '-c', client, folder=folder, label='http')
+  File "F:\20261\attt\demo\snort3-ids-lab\scripts\lab.py", line 67, in compose
+    return run(COMPOSE + list(args), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\20261\attt\demo\snort3-ids-lab\scripts\lab.py", line 62, in run
+    raise RuntimeError(f'{args}: exit {result.returncode}\n{result.stderr}')
+RuntimeError: ['docker', '--context', 'desktop-linux', 'compose', '-f', 'F:\\20261\\attt\\demo\\snort3-ids-lab\\compose.yaml', 'exec', '-T', 'traffic', 'python', '-c', "import http.client,time\nfor _ in range(1):\n c=http.client.HTTPConnection('172.18.0.2',8080,timeout=5); c.request('GET','//admin')\n r=c.getresponse(); print(r.status); print(r.read().decode()); assert r.status==404\n c.close(); time.sleep(0.2)"]: exit 1
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+AssertionError
+

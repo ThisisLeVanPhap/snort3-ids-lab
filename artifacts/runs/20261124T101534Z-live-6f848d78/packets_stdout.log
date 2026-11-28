@@ -1,0 +1,47 @@
+10:15:43.380864 IP 172.18.0.3.38202 > 172.18.0.2.8080: Flags [S], seq 3527787417, win 64240, options [mss 1460,sackOK,TS val 1366385622 ecr 0,nop,wscale 7], length 0
+E..<U.@.@............:...E..........XX.........
+Qqc.........
+10:15:43.380922 IP 172.18.0.2.8080 > 172.18.0.3.38202: Flags [S.], seq 2138503298, ack 3527787418, win 65160, options [mss 1460,sackOK,TS val 2125539164 ecr 1366385622,nop,wscale 7], length 0
+E..<..@.@..............:.v...E......XX.........
+~.'\Qqc.....
+10:15:43.380949 IP 172.18.0.3.38202 > 172.18.0.2.8080: Flags [.], ack 1, win 502, options [nop,nop,TS val 1366385622 ecr 2125539164], length 0
+E..4U.@.@............:...E...v......XP.....
+Qqc.~.'\
+10:15:43.381044 IP 172.18.0.3.38202 > 172.18.0.2.8080: Flags [P.], seq 1:75, ack 1, win 502, options [nop,nop,TS val 1366385622 ecr 2125539164], length 74: HTTP: GET /health HTTP/1.1
+E..~U.@.@............:...E...v......X......
+Qqc.~.'\GET /health HTTP/1.1
+Host: 172.18.0.2:8080
+Accept-Encoding: identity
+
+
+10:15:43.381052 IP 172.18.0.2.8080 > 172.18.0.3.38202: Flags [.], ack 75, win 509, options [nop,nop,TS val 2125539164 ecr 1366385622], length 0
+E..4'.@.@..............:.v...E......XP.....
+~.'\Qqc.
+10:15:43.381482 IP 172.18.0.2.8080 > 172.18.0.3.38202: Flags [P.], seq 1:132, ack 75, win 509, options [nop,nop,TS val 2125539164 ecr 1366385622], length 131: HTTP: HTTP/1.1 200 OK
+E...'.@.@..O...........:.v...E......X......
+~.'\Qqc.HTTP/1.1 200 OK
+Server: BaseHTTP/0.6 Python/3.11.18
+Date: Tue, 24 Nov 2026 10:15:43 GMT
+Content-Length: 7
+Connection: close
+
+
+10:15:43.381582 IP 172.18.0.3.38202 > 172.18.0.2.8080: Flags [.], ack 132, win 501, options [nop,nop,TS val 1366385622 ecr 2125539164], length 0
+E..4U.@.@............:...E...v......XP.....
+Qqc.~.'\
+10:15:43.381609 IP 172.18.0.2.8080 > 172.18.0.3.38202: Flags [P.], seq 132:139, ack 75, win 509, options [nop,nop,TS val 2125539164 ecr 1366385622], length 7: HTTP
+E..;'.@.@..............:.v...E......XW.....
+~.'\Qqc.lab ok
+
+10:15:43.381628 IP 172.18.0.3.38202 > 172.18.0.2.8080: Flags [.], ack 139, win 501, options [nop,nop,TS val 1366385622 ecr 2125539164], length 0
+E..4U.@.@............:...E...v......XP.....
+Qqc.~.'\
+10:15:43.381666 IP 172.18.0.2.8080 > 172.18.0.3.38202: Flags [F.], seq 139, ack 75, win 509, options [nop,nop,TS val 2125539165 ecr 1366385622], length 0
+E..4'.@.@..............:.v...E......XP.....
+~.']Qqc.
+10:15:43.381927 IP 172.18.0.3.38202 > 172.18.0.2.8080: Flags [F.], seq 75, ack 140, win 501, options [nop,nop,TS val 1366385623 ecr 2125539165], length 0
+E..4U.@.@............:...E...v......XP.....
+Qqc.~.']
+10:15:43.381936 IP 172.18.0.2.8080 > 172.18.0.3.38202: Flags [.], ack 76, win 509, options [nop,nop,TS val 2125539165 ecr 1366385623], length 0
+E..4'.@.@..............:.v...E......XP.....
+~.']Qqc.

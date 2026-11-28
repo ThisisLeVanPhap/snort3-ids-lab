@@ -1,0 +1,21 @@
+{
+  "status": "INVALID",
+  "errors": [
+    {
+      "run_id": "20261124T101442Z-live-0ec9dc53",
+      "slot": [
+        "HTTP-012",
+        1,
+        "tuned"
+      ],
+      "error": "Required evidence missing from hash inventory: alert_json.txt"
+    },
+    {
+      "run_id": "20261124T101454Z-replay-9b4117b3",
+      "error": "Invalid paired PCAP source"
+    }
+  ],
+  "missing_slots": [],
+  "dataset_manifest_sha256": "ee0ca49ac336c6d5e77e23a188eccb40c888517feaeca943a07d5926c74f84da",
+  "protocol_sha256": "835ee067b7ebe510149852cbc58be9cf16bf6fce4aa2018800d7b5c3e6ab8746"
+}

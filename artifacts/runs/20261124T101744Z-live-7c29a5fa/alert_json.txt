@@ -1,0 +1,1 @@
+{ "timestamp" : "11/24-10:17:57.781995", "pkt_num" : 31, "proto" : "TCP", "src_ap" : "172.18.0.3:53420", "dst_ap" : "172.18.0.2:8085", "rule" : "122:1:1", "msg" : "(port_scan) TCP portscan" }

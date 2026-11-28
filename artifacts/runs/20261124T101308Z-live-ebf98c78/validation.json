@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "expected_alert": false,
+  "observed_custom_alerts": 0,
+  "total_alerts": 0,
+  "event_types": [],
+  "expected_custom_alerts": 0,
+  "analyzed_packets": 12
+}

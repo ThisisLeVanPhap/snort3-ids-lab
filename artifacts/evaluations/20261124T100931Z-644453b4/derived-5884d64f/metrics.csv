@@ -1,0 +1,5 @@
+group,profile,TP,FP,TN,FN,precision,recall,fpr,specificity,f1,na_reasons,evaluated_cases,excluded_runs,unverified_runs,actual_snort_alerts,relevant_alerts
+http,baseline,3,3,3,0,0.5,1.0,0.5,0.5,0.6666666666666666,{},9,0,2,6,6
+http,tuned,3,0,6,0,1.0,1.0,0.0,1.0,1.0,{},9,0,2,3,3
+scan,baseline,0,0,0,0,,,,,,"{""precision"": ""N/A because denominator is zero"", ""recall"": ""N/A because denominator is zero"", ""f1"": ""N/A because precision or recall is undefined"", ""fpr"": ""N/A because denominator is zero"", ""specificity"": ""N/A because denominator is zero""}",0,0,7,0,0
+scan,tuned,0,0,0,0,,,,,,"{""precision"": ""N/A because denominator is zero"", ""recall"": ""N/A because denominator is zero"", ""f1"": ""N/A because precision or recall is undefined"", ""fpr"": ""N/A because denominator is zero"", ""specificity"": ""N/A because denominator is zero""}",0,0,7,0,0

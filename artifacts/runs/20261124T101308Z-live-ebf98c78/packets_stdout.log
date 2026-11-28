@@ -1,0 +1,61 @@
+10:13:16.696555 IP 172.18.0.3.55238 > 172.18.0.2.8080: Flags [S], seq 3176289991, win 64240, options [mss 1460,sackOK,TS val 1366249403 ecr 0,nop,wscale 7], length 0
+E..<c.@.@.~..............RV.........XX.........
+QoO.........
+10:13:16.696630 IP 172.18.0.2.8080 > 172.18.0.3.55238: Flags [S.], seq 1772500183, ack 3176289992, win 65160, options [mss 1460,sackOK,TS val 2125402945 ecr 1366249403,nop,wscale 7], length 0
+E..<..@.@...............i.4..RV.....XX.........
+~..AQoO.....
+10:13:16.696660 IP 172.18.0.3.55238 > 172.18.0.2.8080: Flags [.], ack 1, win 502, options [nop,nop,TS val 1366249403 ecr 2125402945], length 0
+E..4c.@.@................RV.i.4.....XP.....
+QoO.~..A
+10:13:16.696783 IP 172.18.0.3.55238 > 172.18.0.2.8080: Flags [P.], seq 1:94, ack 1, win 502, options [nop,nop,TS val 1366249403 ecr 2125402945], length 93: HTTP: POST /admin HTTP/1.1
+E...c.@.@.~..............RV.i.4.....X......
+QoO.~..APOST /admin HTTP/1.1
+Host: 172.18.0.2:8080
+Accept-Encoding: identity
+Content-Length: 0
+
+
+10:13:16.696793 IP 172.18.0.2.8080 > 172.18.0.3.55238: Flags [.], ack 94, win 509, options [nop,nop,TS val 2125402945 ecr 1366249403], length 0
+E..4..@.@...............i.4..RW%....XP.....
+~..AQoO.
+10:13:16.697389 IP 172.18.0.2.8080 > 172.18.0.3.55238: Flags [P.], seq 1:198, ack 94, win 509, options [nop,nop,TS val 2125402946 ecr 1366249403], length 197: HTTP: HTTP/1.1 501 Unsupported method ('POST')
+E.....@.@..1............i.4..RW%....Y......
+~..BQoO.HTTP/1.1 501 Unsupported method ('POST')
+Server: BaseHTTP/0.6 Python/3.11.18
+Date: Tue, 24 Nov 2026 10:13:16 GMT
+Connection: close
+Content-Type: text/html;charset=utf-8
+Content-Length: 357
+
+
+10:13:16.697479 IP 172.18.0.3.55238 > 172.18.0.2.8080: Flags [.], ack 198, win 501, options [nop,nop,TS val 1366249404 ecr 2125402946], length 0
+E..4c.@.@................RW%i.5.....XP.....
+QoO.~..B
+10:13:16.697516 IP 172.18.0.2.8080 > 172.18.0.3.55238: Flags [P.], seq 198:555, ack 94, win 509, options [nop,nop,TS val 2125402946 ecr 1366249404], length 357: HTTP
+E.....@.@...............i.5..RW%....Y......
+~..BQoO.<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Error response</title>
+    </head>
+    <body>
+        <h1>Error response</h1>
+        <p>Error code: 501</p>
+        <p>Message: Unsupported method ('POST').</p>
+        <p>Error code explanation: 501 - Server does not support this operation.</p>
+    </body>
+</html>
+
+10:13:16.697540 IP 172.18.0.3.55238 > 172.18.0.2.8080: Flags [.], ack 555, win 501, options [nop,nop,TS val 1366249404 ecr 2125402946], length 0
+E..4c.@.@................RW%i.7.....XP.....
+QoO.~..B
+10:13:16.697576 IP 172.18.0.2.8080 > 172.18.0.3.55238: Flags [F.], seq 555, ack 94, win 509, options [nop,nop,TS val 2125402946 ecr 1366249404], length 0
+E..4..@.@...............i.7..RW%....XP.....
+~..BQoO.
+10:13:16.697879 IP 172.18.0.3.55238 > 172.18.0.2.8080: Flags [F.], seq 94, ack 556, win 501, options [nop,nop,TS val 1366249404 ecr 2125402946], length 0
+E..4c.@.@................RW%i.7.....XP.....
+QoO.~..B
+10:13:16.697898 IP 172.18.0.2.8080 > 172.18.0.3.55238: Flags [.], ack 95, win 509, options [nop,nop,TS val 2125402946 ecr 1366249404], length 0
+E..4..@.@...............i.7..RW&....XP.....
+~..BQoO.

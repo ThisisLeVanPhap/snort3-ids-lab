@@ -1,0 +1,47 @@
+10:12:17.360795 IP 172.18.0.3.35870 > 172.18.0.2.8080: Flags [S], seq 2420220720, win 64240, options [mss 1460,sackOK,TS val 1366194811 ecr 0,nop,wscale 7], length 0
+E..<..@.@.1..............A.0........XX.........
+Qnz{........
+10:12:17.360861 IP 172.18.0.2.8080 > 172.18.0.3.35870: Flags [S.], seq 2798377192, ack 2420220721, win 65160, options [mss 1460,sackOK,TS val 2125348353 ecr 1366194811,nop,wscale 7], length 0
+E..<..@.@....................A.1....XX.........
+~.>.Qnz{....
+10:12:17.360888 IP 172.18.0.3.35870 > 172.18.0.2.8080: Flags [.], ack 1, win 502, options [nop,nop,TS val 1366194811 ecr 2125348353], length 0
+E..4..@.@.1..............A.1........XP.....
+Qnz{~.>.
+10:12:17.360975 IP 172.18.0.3.35870 > 172.18.0.2.8080: Flags [P.], seq 1:85, ack 1, win 502, options [nop,nop,TS val 1366194811 ecr 2125348353], length 84: HTTP: GET /admin?source=lab HTTP/1.1
+E.....@.@.12.............A.1........X......
+Qnz{~.>.GET /admin?source=lab HTTP/1.1
+Host: 172.18.0.2:8080
+Accept-Encoding: identity
+
+
+10:12:17.360983 IP 172.18.0.2.8080 > 172.18.0.3.35870: Flags [.], ack 85, win 509, options [nop,nop,TS val 2125348353 ecr 1366194811], length 0
+E..4.'@.@..s.................A......XP.....
+~.>.Qnz{
+10:12:17.361444 IP 172.18.0.2.8080 > 172.18.0.3.35870: Flags [P.], seq 1:140, ack 85, win 509, options [nop,nop,TS val 2125348353 ecr 1366194811], length 139: HTTP: HTTP/1.1 404 Not Found
+E....(@.@....................A......X......
+~.>.Qnz{HTTP/1.1 404 Not Found
+Server: BaseHTTP/0.6 Python/3.11.18
+Date: Tue, 24 Nov 2026 10:12:17 GMT
+Content-Length: 10
+Connection: close
+
+
+10:12:17.361534 IP 172.18.0.3.35870 > 172.18.0.2.8080: Flags [.], ack 140, win 501, options [nop,nop,TS val 1366194811 ecr 2125348353], length 0
+E..4..@.@.1..............A.....t....XP.....
+Qnz{~.>.
+10:12:17.361566 IP 172.18.0.2.8080 > 172.18.0.3.35870: Flags [P.], seq 140:150, ack 85, win 509, options [nop,nop,TS val 2125348353 ecr 1366194811], length 10: HTTP
+E..>.)@.@..g...............t.A......XZ.....
+~.>.Qnz{not found
+
+10:12:17.361592 IP 172.18.0.3.35870 > 172.18.0.2.8080: Flags [.], ack 150, win 501, options [nop,nop,TS val 1366194811 ecr 2125348353], length 0
+E..4..@.@.1..............A.....~....XP.....
+Qnz{~.>.
+10:12:17.361663 IP 172.18.0.2.8080 > 172.18.0.3.35870: Flags [F.], seq 150, ack 85, win 509, options [nop,nop,TS val 2125348353 ecr 1366194811], length 0
+E..4.*@.@..p...............~.A......XP.....
+~.>.Qnz{
+10:12:17.361925 IP 172.18.0.3.35870 > 172.18.0.2.8080: Flags [F.], seq 85, ack 151, win 501, options [nop,nop,TS val 1366194812 ecr 2125348353], length 0
+E..4..@.@.1..............A..........XP.....
+Qnz|~.>.
+10:12:17.361934 IP 172.18.0.2.8080 > 172.18.0.3.35870: Flags [.], ack 86, win 509, options [nop,nop,TS val 2125348354 ecr 1366194812], length 0
+E..4.+@.@..o.................A......XP.....
+~.>.Qnz|

@@ -1,0 +1,3 @@
+READY F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T100959Z-live-69ebac29
+F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T100959Z-live-69ebac29
+{"scenario_id": "HTTP-002", "timestamp": "11/24-10:10:08.470984", "pkt_num": 5, "proto": "TCP", "src_ap": "172.18.0.3:57400", "dst_ap": "172.18.0.2:8080", "rule": "1:1000001:2", "msg": "IT4015 lab exact GET admin path signature"}

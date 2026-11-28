@@ -1,0 +1,90 @@
+{
+  "evaluation_A": {
+    "http": {
+      "baseline": {
+        "TP": 4,
+        "FP": 3,
+        "TN": 3,
+        "FN": 0,
+        "precision": 0.5714285714285714,
+        "recall": 1.0,
+        "fpr": 0.5,
+        "specificity": 0.5,
+        "f1": 0.7272727272727273,
+        "na_reasons": {},
+        "evaluated_cases": 10,
+        "excluded_runs": 1,
+        "unverified_runs": 0,
+        "actual_snort_alerts": 7,
+        "relevant_alerts": 7
+      },
+      "tuned": {
+        "TP": 4,
+        "FP": 0,
+        "TN": 6,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "f1": 1.0,
+        "na_reasons": {},
+        "evaluated_cases": 10,
+        "excluded_runs": 1,
+        "unverified_runs": 0,
+        "actual_snort_alerts": 4,
+        "relevant_alerts": 4
+      }
+    },
+    "scan": {
+      "baseline": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 5,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "f1": 1.0,
+        "na_reasons": {},
+        "evaluated_cases": 6,
+        "excluded_runs": 0,
+        "unverified_runs": 1,
+        "actual_snort_alerts": 1,
+        "relevant_alerts": 1
+      },
+      "tuned": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 5,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "specificity": 1.0,
+        "f1": 1.0,
+        "na_reasons": {},
+        "evaluated_cases": 6,
+        "excluded_runs": 0,
+        "unverified_runs": 1,
+        "actual_snort_alerts": 1,
+        "relevant_alerts": 1
+      }
+    }
+  },
+  "evaluation_B": {
+    "status": "QUALITATIVE_ONLY",
+    "metrics": null,
+    "reason": "No enforced authentication/access policy; security labels are assumptions"
+  },
+  "named_cases": 20,
+  "primary_cases": 18,
+  "planned_runs": 56,
+  "recorded_runs": 48,
+  "valid_runs": 46,
+  "excluded_runs": 2,
+  "unverified_runs": 8,
+  "independent_captures": 23,
+  "actual_alerts_all_valid_runs": 21
+}

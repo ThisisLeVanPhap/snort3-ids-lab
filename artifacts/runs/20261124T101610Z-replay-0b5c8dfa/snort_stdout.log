@@ -1,0 +1,154 @@
+--------------------------------------------------
+o")~   Snort++ 3.10.0.0
+--------------------------------------------------
+Loading /out/snort.lua:
+	port_scan
+	ips
+	trace
+	output
+	active
+	alerts
+	daq
+	decode
+	host_cache
+	host_tracker
+	hosts
+	network
+	packets
+	process
+	search_engine
+	so_proxy
+	stream
+	stream_tcp
+	http_inspect
+	binder
+	alert_json
+Finished /out/snort.lua:
+Loading rule args:
+Loading /out/local.rules:
+Finished /out/local.rules:
+Finished rule args:
+--------------------------------------------------
+pcre counts
+               pcre_rules: 2
+              pcre_native: 2
+--------------------------------------------------
+ips policies rule stats
+              id  loaded  shared enabled    file
+               0     641       0     641    /out/snort.lua
+--------------------------------------------------
+rule counts
+       total rules loaded: 641
+               text rules: 1
+            builtin rules: 640
+            option chains: 641
+            chain headers: 2
+--------------------------------------------------
+port rule counts
+             tcp     udp    icmp      ip
+     any     640       0       0       0
+   total     640       0       0       0
+--------------------------------------------------
+service rule counts          to-srv  to-cli
+                     http:        1       0
+                    http2:        1       0
+                    http3:        1       0
+                    total:        3       0
+--------------------------------------------------
+fast pattern groups
+                to_server: 3
+--------------------------------------------------
+search engine (ac_bnfa)
+                instances: 3
+                 patterns: 3
+            pattern chars: 21
+               num states: 21
+         num match states: 3
+             memory scale: KB
+             total memory: 3.99023
+           pattern memory: 0.134766
+        match list memory: 0.257812
+        transition memory: 3.22266
+--------------------------------------------------
+pcap DAQ configured to read-file.
+Commencing packet processing
+Retry queue interval is: 200 ms
+++ [0] /input.pcap
+-- [0] /input.pcap
+--------------------------------------------------
+Packet Statistics
+--------------------------------------------------
+daq
+                    pcaps: 1
+                 received: 60
+                 analyzed: 60
+                    allow: 60
+                 rx_bytes: 5100
+--------------------------------------------------
+codec
+                    total: 60          	(100.000%)
+                      eth: 60          	(100.000%)
+                     ipv4: 60          	(100.000%)
+                      tcp: 60          	(100.000%)
+--------------------------------------------------
+Module Statistics
+--------------------------------------------------
+ac_bnfa
+                 searches: 5
+                    bytes: 35
+--------------------------------------------------
+binder
+                new_flows: 5
+                 inspects: 5
+--------------------------------------------------
+detection
+                 analyzed: 60
+             pdu_searches: 5
+--------------------------------------------------
+http_inspect
+                    flows: 5
+                    scans: 25
+              reassembles: 25
+              inspections: 25
+                 requests: 5
+                responses: 5
+             get_requests: 5
+  max_concurrent_sessions: 1
+              total_bytes: 1000
+--------------------------------------------------
+port_scan
+                  packets: 60
+                 trackers: 2
+--------------------------------------------------
+stream
+                    flows: 5
+             total_prunes: 5
+            closed_prunes: 5
+--------------------------------------------------
+stream_tcp
+                 sessions: 5
+                      max: 5
+                  created: 5
+                 released: 5
+             instantiated: 5
+                   setups: 5
+             syn_trackers: 5
+              segs_queued: 15
+            segs_released: 15
+                segs_used: 15
+          rebuilt_packets: 25
+            rebuilt_bytes: 1060
+                     syns: 5
+                 syn_acks: 5
+                     fins: 10
+                 max_segs: 1
+                max_bytes: 131
+--------------------------------------------------
+Summary Statistics
+--------------------------------------------------
+timing
+                  runtime: 00:00:00
+                  seconds: 0.054194
+                 pkts/sec: 1107
+                Mbits/sec: 1
+o")~   Snort exiting

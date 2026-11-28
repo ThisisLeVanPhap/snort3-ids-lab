@@ -1,0 +1,1 @@
+alert tcp any any -> any 8080 (msg:"IT4015 lab exact GET admin path signature"; flow:to_server,established; http_method; content:"GET"; pcre:"/^GET$/"; http_uri:path; content:"/admin"; pcre:"/^\x2fadmin$/"; sid:1000001; rev:2;)

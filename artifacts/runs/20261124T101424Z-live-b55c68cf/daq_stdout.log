@@ -1,0 +1,30 @@
+Available DAQ modules:
+afpacket(v7): live inline multi unpriv
+ Variables:
+  buffer_size_mb <arg> - Packet buffer space to allocate in megabytes
+  debug - Enable debugging output to stdout
+  fanout_type <arg> - Fanout loadbalancing method
+  fanout_flag <arg> - Fanout loadbalancing option
+  use_tx_ring - Use memory-mapped TX ring
+bpf(v1): inline unpriv wrapper
+dump(v5): inline unpriv wrapper
+ Variables:
+  file <arg> - PCAP filename to output transmitted packets to (default: inline-out.pcap)
+  output <arg> - Set to none to prevent output from being written to file (deprecated)
+  dump-rx [arg] - Also dump received packets to their own PCAP file (default: inline-in.pcap)
+fst(v1): unpriv wrapper
+ Variables:
+  no_binding_verdicts - Disables enforcement of binding verdicts
+  enable_meta_ack - Enables support for filtering bare TCP acks
+  ignore_checksums - Ignore bad checksums while decoding
+gwlb(v1): inline unpriv wrapper
+pcap(v4): readback live multi unpriv
+ Variables:
+  buffer_size <arg> - Packet buffer space to allocate in bytes
+  no_promiscuous - Disables opening the interface in promiscuous mode
+  no_immediate - Disables immediate mode for traffic capture (may cause unbounded blocking)
+  readback_timeout - Return timeout receive status in file readback mode
+savefile(v1): readback multi unpriv
+trace(v1): inline unpriv wrapper
+ Variables:
+  file <arg> - Filename to write text traces to (default: inline-out.txt)

@@ -1,0 +1,2 @@
+{"timestamp": "11/24-10:17:31.575985", "pkt_num": 21, "proto": "TCP", "src_ap": "172.18.0.3:59480", "dst_ap": "172.18.0.2:8091", "rule": "122:1:1", "msg": "(port_scan) TCP portscan"}
+F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T101739Z-replay-c4846002

@@ -1,0 +1,352 @@
+[
+  {
+    "case_id": "HTTP-001",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T100932Z-live-23442a46"
+      },
+      "baseline": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T100954Z-replay-2b1a53b9"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-002",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:2",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:10:08.470984"
+          }
+        ],
+        "run_id": "20261124T100959Z-live-69ebac29"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:10:08.470984"
+          }
+        ],
+        "run_id": "20261124T101014Z-replay-d754a201"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-002",
+    "repetition": 2,
+    "primary": false,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:2",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:10:29.114266"
+          }
+        ],
+        "run_id": "20261124T101018Z-live-8e0f1ae3"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:10:29.114266"
+          }
+        ],
+        "run_id": "20261124T101034Z-replay-06fe10a9"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-002",
+    "repetition": 3,
+    "primary": false,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:2",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:10:45.792666"
+          }
+        ],
+        "run_id": "20261124T101038Z-live-5c983a61"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:10:45.792666"
+          }
+        ],
+        "run_id": "20261124T101052Z-replay-7aceeb20"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-003",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101056Z-live-85926dcf"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:11:06.581400"
+          }
+        ],
+        "run_id": "20261124T101112Z-replay-88b0bade"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-003",
+    "repetition": 2,
+    "primary": false,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101118Z-live-15ec7b88"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:11:30.001941"
+          }
+        ],
+        "run_id": "20261124T101137Z-replay-aac284b6"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-003",
+    "repetition": 3,
+    "primary": false,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101142Z-live-7505f910"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:11:58.444698"
+          }
+        ],
+        "run_id": "20261124T101204Z-replay-5b4550ac"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-004",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:2",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:12:17.360975"
+          }
+        ],
+        "run_id": "20261124T101208Z-live-90d66896"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:12:17.360975"
+          }
+        ],
+        "run_id": "20261124T101223Z-replay-bce46731"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-005",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101227Z-live-d7fc0b38"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:12:38.333094"
+          }
+        ],
+        "run_id": "20261124T101244Z-replay-1f022378"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-006",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101248Z-live-eee09868"
+      },
+      "baseline": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101303Z-replay-5007c105"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-007",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101308Z-live-ebf98c78"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:13:16.696783"
+          }
+        ],
+        "run_id": "20261124T101322Z-replay-b4814e95"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-008",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:2",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:13:37.071306"
+          }
+        ],
+        "run_id": "20261124T101327Z-live-534cc748"
+      },
+      "baseline": {
+        "prediction": true,
+        "alerts": 1,
+        "detection_points": [
+          {
+            "rule": "1:1000001:1",
+            "pkt_num": 5,
+            "timestamp": "11/24-10:13:37.071306"
+          }
+        ],
+        "run_id": "20261124T101341Z-replay-2bf3ef30"
+      }
+    }
+  },
+  {
+    "case_id": "HTTP-009",
+    "repetition": 1,
+    "primary": true,
+    "same_pcap": true,
+    "profiles": {
+      "tuned": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101346Z-live-c3ef4b0a"
+      },
+      "baseline": {
+        "prediction": false,
+        "alerts": 0,
+        "detection_points": [],
+        "run_id": "20261124T101401Z-replay-e9d2db4e"
+      }
+    }
+  }
+]

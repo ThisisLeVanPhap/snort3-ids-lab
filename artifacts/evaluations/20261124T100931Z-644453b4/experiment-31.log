@@ -1,0 +1,2 @@
+{"timestamp": "11/24-10:14:53.196682", "pkt_num": 5, "proto": "TCP", "src_ap": "172.18.0.3:44998", "dst_ap": "172.18.0.2:8080", "rule": "1:1000001:1", "msg": "IT4015 lab admin path signature"}
+F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T101454Z-replay-9b4117b3

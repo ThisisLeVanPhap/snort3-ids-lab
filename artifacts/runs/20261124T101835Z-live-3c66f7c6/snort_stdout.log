@@ -1,0 +1,136 @@
+--------------------------------------------------
+o")~   Snort++ 3.10.0.0
+--------------------------------------------------
+Loading /out/snort.lua:
+	trace
+	decode
+	host_cache
+	ips
+	output
+	port_scan
+	alert_json
+	binder
+	http_inspect
+	stream_tcp
+	stream
+	so_proxy
+	search_engine
+	process
+	packets
+	network
+	hosts
+	host_tracker
+	daq
+	active
+	alerts
+Finished /out/snort.lua:
+Loading rule args:
+Loading /out/local.rules:
+Finished /out/local.rules:
+Finished rule args:
+--------------------------------------------------
+ips policies rule stats
+              id  loaded  shared enabled    file
+               0     641       0     641    /out/snort.lua
+--------------------------------------------------
+rule counts
+       total rules loaded: 641
+               text rules: 1
+            builtin rules: 640
+            option chains: 641
+            chain headers: 2
+--------------------------------------------------
+port rule counts
+             tcp     udp    icmp      ip
+     any     640       0       0       0
+   total     640       0       0       0
+--------------------------------------------------
+service rule counts          to-srv  to-cli
+                     http:        1       0
+                    http2:        1       0
+                    http3:        1       0
+                    total:        3       0
+--------------------------------------------------
+fast pattern groups
+                to_server: 3
+--------------------------------------------------
+search engine (ac_bnfa)
+                instances: 3
+                 patterns: 3
+            pattern chars: 21
+               num states: 21
+         num match states: 3
+             memory scale: KB
+             total memory: 3.99023
+           pattern memory: 0.134766
+        match list memory: 0.257812
+        transition memory: 3.22266
+--------------------------------------------------
+pcap DAQ configured to read-file.
+Commencing packet processing
+Retry queue interval is: 200 ms
+++ [0] /input.pcap
+-- [0] /input.pcap
+--------------------------------------------------
+Packet Statistics
+--------------------------------------------------
+daq
+                    pcaps: 1
+                 received: 70
+                 analyzed: 70
+                    allow: 70
+                 rx_bytes: 4528
+--------------------------------------------------
+codec
+                    total: 70          	(100.000%)
+                      eth: 70          	(100.000%)
+                     ipv4: 70          	(100.000%)
+                      tcp: 70          	(100.000%)
+--------------------------------------------------
+Module Statistics
+--------------------------------------------------
+binder
+                new_flows: 33
+                 no_match: 31
+                 inspects: 33
+--------------------------------------------------
+detection
+                 analyzed: 70
+                   alerts: 1
+             total_alerts: 1
+                   logged: 1
+--------------------------------------------------
+ips_actions
+                    alert: 1
+--------------------------------------------------
+port_scan
+                  packets: 70
+                 trackers: 2
+--------------------------------------------------
+stream
+                    flows: 33
+             total_prunes: 31
+            closed_prunes: 31
+--------------------------------------------------
+stream_tcp
+                 sessions: 33
+                      max: 33
+                  created: 33
+                 released: 33
+             instantiated: 33
+                   setups: 33
+             syn_trackers: 33
+                     syns: 33
+                 syn_acks: 2
+                     rsts: 33
+          rsts_ok_rfc5961: 2
+              rsts_ack_ok: 31
+--------------------------------------------------
+Summary Statistics
+--------------------------------------------------
+timing
+                  runtime: 00:00:00
+                  seconds: 0.038570
+                 pkts/sec: 1815
+                Mbits/sec: 1
+o")~   Snort exiting

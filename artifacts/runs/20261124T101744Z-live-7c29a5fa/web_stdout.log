@@ -1,0 +1,92 @@
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:09:37] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:09:48] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:10:02] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:10:08] "GET /admin HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:10:22] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:10:29] "GET /admin HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:10:40] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:10:45] "GET /admin HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:11:00] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:11:06] "GET /administrator HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:11:20] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:11:30] "GET /administrator HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:11:46] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:11:58] "GET /administrator HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:12:11] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:12:17] "GET /admin?source=lab HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:12:31] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:12:38] "GET /admin/ HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:12:51] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:12:56] "GET / HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:13:11] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:13:16] code 501, message Unsupported method ('POST')
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:13:16] "POST /admin HTTP/1.1" 501 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:13:28] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:13:37] "GET /%61dmin HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:13:49] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:13:54] "GET /about HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:14:09] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:14:15] "GET /admin HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:14:26] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:14:31] "GET /docs/../admin HTTP/1.1" 404 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:14:47] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:14:53] "GET //admin HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:15:00] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:15:06] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:15:20] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:15:25] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:15:36] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:15:43] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:15:56] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:16:04] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:16:04] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:16:05] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:16:05] "GET /health HTTP/1.1" 200 -
+web-1  | 172.18.0.3 - - [24/Nov/2026 10:16:05] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:16:17] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:16:37] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:17:01] "GET /health HTTP/1.1" 200 -
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:17:23] "GET /health HTTP/1.1" 200 -
+web-1  | ----------------------------------------
+web-1  | Exception occurred during processing of request from ('172.18.0.3', 38706)
+web-1  | Traceback (most recent call last):
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 317, in _handle_request_noblock
+web-1  |     self.process_request(request, client_address)
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 348, in process_request
+web-1  |     self.finish_request(request, client_address)
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 361, in finish_request
+web-1  |     self.RequestHandlerClass(request, client_address, self)
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 755, in __init__
+web-1  |     self.handle()
+web-1  |   File "/usr/local/lib/python3.11/http/server.py", line 440, in handle
+web-1  |     self.handle_one_request()
+web-1  |   File "/usr/local/lib/python3.11/http/server.py", line 408, in handle_one_request
+web-1  |     self.raw_requestline = self.rfile.readline(65537)
+web-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+web-1  |   File "/usr/local/lib/python3.11/socket.py", line 718, in readinto
+web-1  |     return self._sock.recv_into(b)
+web-1  |            ^^^^^^^^^^^^^^^^^^^^^^^
+web-1  | ConnectionResetError: [Errno 104] Connection reset by peer
+web-1  | ----------------------------------------
+web-1  | 127.0.0.1 - - [24/Nov/2026 10:17:46] "GET /health HTTP/1.1" 200 -
+web-1  | ----------------------------------------
+web-1  | Exception occurred during processing of request from ('172.18.0.3', 41830)
+web-1  | Traceback (most recent call last):
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 317, in _handle_request_noblock
+web-1  |     self.process_request(request, client_address)
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 348, in process_request
+web-1  |     self.finish_request(request, client_address)
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 361, in finish_request
+web-1  |     self.RequestHandlerClass(request, client_address, self)
+web-1  |   File "/usr/local/lib/python3.11/socketserver.py", line 755, in __init__
+web-1  |     self.handle()
+web-1  |   File "/usr/local/lib/python3.11/http/server.py", line 440, in handle
+web-1  |     self.handle_one_request()
+web-1  |   File "/usr/local/lib/python3.11/http/server.py", line 408, in handle_one_request
+web-1  |     self.raw_requestline = self.rfile.readline(65537)
+web-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+web-1  |   File "/usr/local/lib/python3.11/socket.py", line 718, in readinto
+web-1  |     return self._sock.recv_into(b)
+web-1  |            ^^^^^^^^^^^^^^^^^^^^^^^
+web-1  | ConnectionResetError: [Errno 104] Connection reset by peer
+web-1  | ----------------------------------------

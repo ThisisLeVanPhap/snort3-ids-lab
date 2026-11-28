@@ -1,0 +1,3 @@
+READY F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T101719Z-live-cef9ae2b
+F:\20261\attt\demo\snort3-ids-lab\artifacts\runs\20261124T101719Z-live-cef9ae2b
+{"scenario_id": "SCAN-106", "timestamp": "11/24-10:17:32.076636", "pkt_num": 31, "proto": "TCP", "src_ap": "172.18.0.3:57174", "dst_ap": "172.18.0.2:8073", "rule": "122:1:1", "msg": "(port_scan) TCP portscan"}

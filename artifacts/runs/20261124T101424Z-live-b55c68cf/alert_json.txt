@@ -1,0 +1,1 @@
+{ "timestamp" : "11/24-10:14:31.636427", "pkt_num" : 5, "proto" : "TCP", "src_ap" : "172.18.0.3:44462", "dst_ap" : "172.18.0.2:8080", "rule" : "1:1000001:2", "msg" : "IT4015 lab exact GET admin path signature" }

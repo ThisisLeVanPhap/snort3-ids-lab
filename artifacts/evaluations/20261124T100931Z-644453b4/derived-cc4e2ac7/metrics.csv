@@ -1,0 +1,5 @@
+group,profile,TP,FP,TN,FN,precision,recall,fpr,specificity,f1,na_reasons,evaluated_cases,excluded_runs,unverified_runs,actual_snort_alerts,relevant_alerts
+http,baseline,4,3,3,0,0.5714285714285714,1.0,0.5,0.5,0.7272727272727273,{},10,1,0,7,7
+http,tuned,4,0,6,0,1.0,1.0,0.0,1.0,1.0,{},10,1,0,4,4
+scan,baseline,2,0,5,0,1.0,1.0,0.0,1.0,1.0,{},7,0,0,2,2
+scan,tuned,2,0,5,0,1.0,1.0,0.0,1.0,1.0,{},7,0,0,2,2
